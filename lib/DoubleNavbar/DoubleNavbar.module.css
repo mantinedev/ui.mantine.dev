@@ -1,10 +1,10 @@
 .navbar {
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-6));
+  background-color: var(--mantine-color-surface-panel);
   height: 750px;
   width: 300px;
   display: flex;
   flex-direction: column;
-  border-right: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-4));
+  border-right: 1px solid var(--mantine-color-border);
 }
 
 .wrapper {
@@ -18,12 +18,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  border-right: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-7));
+  border-right: 1px solid var(--mantine-color-border);
 }
 
 .main {
   flex: 1;
-  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+  background-color: var(--mantine-color-surface-muted);
 }
 
 .mainLink {
@@ -36,7 +36,7 @@
   color: light-dark(var(--mantine-color-gray-7), var(--mantine-color-dark-0));
 
   &:hover {
-    background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-5));
+    background-color: var(--mantine-color-surface-muted);
   }
 
   &[data-active] {
@@ -56,7 +56,7 @@
   font-weight: 500;
   padding-top: 18px;
   height: 60px;
-  border-bottom: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-7));
+  border-bottom: 1px solid var(--mantine-color-border);
 }
 
 .logo {
@@ -65,7 +65,7 @@
   justify-content: center;
   height: 60px;
   padding-top: var(--mantine-spacing-md);
-  border-bottom: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-7));
+  border-bottom: 1px solid var(--mantine-color-border);
   margin-bottom: var(--mantine-spacing-xl);
 }
 

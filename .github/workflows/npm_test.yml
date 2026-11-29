@@ -12,17 +12,33 @@ concurrency:
 jobs:
   test_pull_request:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ui.mantine.dev
     steps:
       - uses: actions/checkout@v7
+        with:
+          path: ui.mantine.dev
+      - uses: actions/checkout@v7
+        with:
+          repository: mantinedev/mantine
+          ref: '10.0'
+          path: mantine
       - name: Enable Corepack
         run: corepack enable
       - uses: actions/setup-node@v7
         with:
-          node-version-file: '.nvmrc'
-          cache: 'yarn'
-          cache-dependency-path: '**/yarn.lock'
+          node-version-file: 'mantine/.nvmrc'
+      - name: Build linked Mantine packages
+        working-directory: mantine
+        run: |
+          yarn install --immutable
+          npm run build
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: 'ui.mantine.dev/.nvmrc'
       - name: Install dependencies
-        run: yarn
+        run: yarn install --immutable
       - name: Run build
         run: npm run build
       - name: Run tests

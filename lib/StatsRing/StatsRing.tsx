@@ -28,7 +28,7 @@ export function StatsRing() {
             size={80}
             roundCaps
             thickness={8}
-            sections={[{ value: stat.progress, color: stat.color }]}
+            sections={[{ value: stat.progress, color: stat.color, 'aria-label': stat.label }]}
             label={
               <Center>
                 <Icon size={20} stroke={1.5} />

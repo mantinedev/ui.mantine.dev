@@ -1,9 +1,9 @@
 .wrapper {
   display: flex;
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-8));
+  background-color: var(--mantine-color-surface-panel);
   border-radius: var(--mantine-radius-lg);
   padding: 4px;
-  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-8));
+  border: 1px solid var(--mantine-color-border-subtle);
 
   @media (max-width: $mantine-breakpoint-sm) {
     flex-direction: column;

@@ -12,6 +12,7 @@ export function DropzoneButton() {
     <div className={classes.wrapper}>
       <Dropzone
         openRef={openRef}
+        inputProps={{ style: { display: 'none' } }}
         onDrop={() => {}}
         className={classes.dropzone}
         radius="md"

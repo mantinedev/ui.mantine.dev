@@ -2,8 +2,8 @@
   margin-top: 120px;
   padding-top: calc(var(--mantine-spacing-xl) * 2);
   padding-bottom: calc(var(--mantine-spacing-xl) * 2);
-  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
-  border-top: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-5));
+  background-color: var(--mantine-color-surface-muted);
+  border-top: 1px solid var(--mantine-color-border-subtle);
 }
 
 .logo {
@@ -75,7 +75,7 @@
   margin-top: var(--mantine-spacing-xl);
   padding-top: var(--mantine-spacing-xl);
   padding-bottom: var(--mantine-spacing-xl);
-  border-top: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-4));
+  border-top: 1px solid var(--mantine-color-border-subtle);
 
   @media (max-width: $mantine-breakpoint-sm) {
     flex-direction: column;

@@ -42,7 +42,13 @@ export function StatsRingCard() {
             roundCaps
             thickness={6}
             size={150}
-            sections={[{ value: (completed / total) * 100, color: theme.primaryColor }]}
+            sections={[
+              {
+                value: (completed / total) * 100,
+                color: theme.primaryColor,
+                'aria-label': 'Completed project tasks',
+              },
+            ]}
             label={
               <div>
                 <Text ta="center" fz="lg" className={classes.label}>

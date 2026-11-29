@@ -6,7 +6,7 @@
   padding-top: 0;
   display: flex;
   flex-direction: column;
-  border-right: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-4));
+  border-right: 1px solid var(--mantine-color-border);
 }
 
 .section {
@@ -15,15 +15,15 @@
   margin-bottom: var(--mantine-spacing-md);
 
   &:not(:last-of-type) {
-    border-bottom: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-4));
+    border-bottom: 1px solid var(--mantine-color-border);
   }
 }
 
 .searchCode {
   font-weight: 700;
   font-size: 10px;
-  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-7));
-  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-7));
+  background-color: var(--mantine-color-surface-muted);
+  border: 1px solid var(--mantine-color-border-subtle);
 }
 
 .mainLinks {
@@ -43,7 +43,7 @@
   color: light-dark(var(--mantine-color-gray-7), var(--mantine-color-dark-0));
 
   &:hover {
-    background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+    background-color: var(--mantine-color-surface-muted);
     color: light-dark(var(--mantine-color-gray-7), var(--mantine-color-dark-0));
   }
 }
@@ -89,7 +89,7 @@
   font-weight: 500;
 
   &:hover {
-    background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+    background-color: var(--mantine-color-surface-muted);
     color: light-dark(var(--mantine-color-gray-7), var(--mantine-color-dark-0));
   }
 }

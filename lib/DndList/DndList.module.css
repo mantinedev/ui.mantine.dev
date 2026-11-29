@@ -2,9 +2,9 @@
   display: flex;
   align-items: center;
   border-radius: var(--mantine-radius-md);
-  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-5));
+  border: 1px solid var(--mantine-color-border-subtle);
   padding: var(--mantine-spacing-sm) var(--mantine-spacing-lg);
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-5));
+  background-color: var(--mantine-color-surface-panel);
   margin-bottom: var(--mantine-spacing-sm);
 }
 

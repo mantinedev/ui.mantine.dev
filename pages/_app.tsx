@@ -8,10 +8,11 @@ import '@mantinex/mantine-logo/styles.css';
 
 import Head from 'next/head';
 import { CodeHighlightAdapterProvider, createShikiAdapter } from '@mantine/code-highlight';
-import { DirectionProvider, localStorageColorSchemeManager, MantineProvider } from '@mantine/core';
+import { DirectionProvider } from '@mantine/core';
 import { GaScript } from '@/components/GaScript';
 import { HotKeysHandler } from '@/components/HotKeysHandler';
 import { Search } from '@/components/Search';
+import { ThemeSettingsProvider } from '@/components/ThemeControl/ThemeSettingsProvider';
 
 // Shiki requires async code to load the highlighter
 async function loadShiki() {
@@ -66,16 +67,13 @@ export default function App({ Component, pageProps }: any) {
       <GaScript />
 
       <DirectionProvider initialDirection="ltr" detectDirection={false}>
-        <MantineProvider
-          defaultColorScheme="auto"
-          colorSchemeManager={localStorageColorSchemeManager({ key: 'mantine-ui-color-scheme' })}
-        >
+        <ThemeSettingsProvider>
           <CodeHighlightAdapterProvider adapter={shikiAdapter}>
             <HotKeysHandler />
             <Component {...pageProps} />
             <Search data={pageProps.allComponents} />
           </CodeHighlightAdapterProvider>
-        </MantineProvider>
+        </ThemeSettingsProvider>
       </DirectionProvider>
     </>
   );

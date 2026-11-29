@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Head from 'next/head';
 import { CodeHighlightTabs } from '@mantine/code-highlight';
-import { MantineThemeProvider, useMantineTheme } from '@mantine/core';
+import { useMantineTheme } from '@mantine/core';
 import { getCodeFileIcon } from '@mantinex/dev-icons';
 import { UiComponent } from '../../data';
 import * as UiComponents from '../../lib';
@@ -10,11 +10,10 @@ import { ComponentPreviewControls } from '../ComponentPreviewControls/ComponentP
 
 interface ComponentPreviewProps {
   data: UiComponent;
-  primaryColor: string;
   component: any;
 }
 
-function Preview({ data, primaryColor, component: Component }: ComponentPreviewProps) {
+function Preview({ data, component: Component }: ComponentPreviewProps) {
   const theme = useMantineTheme();
   return (
     <div style={{ padding: data.attributes.canvas.maxWidth ? theme.spacing.sm : 0 }}>
@@ -22,9 +21,7 @@ function Preview({ data, primaryColor, component: Component }: ComponentPreviewP
         canvas={data.attributes.canvas}
         withSpacing={!!data.attributes.canvas.maxWidth}
       >
-        <MantineThemeProvider theme={{ primaryColor }}>
-          <Component {...data.attributes.props} />
-        </MantineThemeProvider>
+        <Component {...data.attributes.props} />
       </ComponentPreview>
     </div>
   );
@@ -36,7 +33,6 @@ interface ComponentPageProps {
 
 export function ComponentPage({ data }: ComponentPageProps) {
   const [state, setState] = useState('preview');
-  const [primaryColor, setPrimaryColor] = useState('blue');
 
   const title = `${data.attributes.title} | Mantine UI`;
 
@@ -54,18 +50,11 @@ export function ComponentPage({ data }: ComponentPageProps) {
         />
       </Head>
 
-      <ComponentPreviewControls
-        state={state}
-        onStateChange={setState}
-        primaryColor={primaryColor}
-        onPrimaryColorChange={setPrimaryColor}
-        {...data}
-      />
+      <ComponentPreviewControls state={state} onStateChange={setState} {...data} />
 
       {state === 'preview' ? (
         <Preview
           component={UiComponents[data.component as keyof typeof UiComponents]}
-          primaryColor={primaryColor}
           data={data}
         />
       ) : (
