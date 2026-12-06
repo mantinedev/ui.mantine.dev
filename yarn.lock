@@ -4456,14 +4456,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-themes@npm:^10.2.0":
-  version: 10.6.10
-  resolution: "@storybook/addon-themes@npm:10.6.10"
+"@storybook/addon-themes@npm:^11.0.0":
+  version: 11.0.2
+  resolution: "@storybook/addon-themes@npm:11.0.2"
   dependencies:
-    ts-dedent: "npm:^2.0.0"
+    ts-dedent: "npm:^2.2.0"
   peerDependencies:
-    storybook: ^10.6.10
-  checksum: 10c0/4ecf9e5508b1c1978b33b17e8525bd03800ee192ba817f4b9128c31be820ace23c887ec5b84b0c891341b00d6fb2b7ab28728bbe00b9c33268a696e4233169ca
+    storybook: ^11.0.2
+  checksum: 10c0/ed32aebb3cecad1f6d19201e6fdd07f2f6c308aa6aad39fd820b7852294998d5001677549755568998fcf36118ac9f7b6571f4c68b19ebe998be17c9f87d8470
   languageName: node
   linkType: hard
 
@@ -9765,7 +9765,7 @@ __metadata:
     "@mantinex/mantine-logo": "npm:^2.0.0"
     "@mantinex/mantine-meta": "npm:^2.0.0"
     "@next/bundle-analyzer": "npm:^16.1.5"
-    "@storybook/addon-themes": "npm:^10.2.0"
+    "@storybook/addon-themes": "npm:^11.0.0"
     "@storybook/nextjs": "npm:^10.2.0"
     "@storybook/react": "npm:^10.2.0"
     "@tabler/icons-react": "npm:^3.36.1"
@@ -12942,6 +12942,13 @@ __metadata:
   version: 2.2.0
   resolution: "ts-dedent@npm:2.2.0"
   checksum: 10c0/175adea838468cc2ff7d5e97f970dcb798bbcb623f29c6088cb21aa2880d207c5784be81ab1741f56b9ac37840cbaba0c0d79f7f8b67ffe61c02634cafa5c303
+  languageName: node
+  linkType: hard
+
+"ts-dedent@npm:^2.2.0":
+  version: 2.3.0
+  resolution: "ts-dedent@npm:2.3.0"
+  checksum: 10c0/bfc3331e0740191c0134fb526e7f01e16657e50955c9395de14703c6ef17119c91651fa044cf558dc9c1dbb0fe1b2a74e303aeebcbd5e3b31acd14f72f545a54
   languageName: node
   linkType: hard
 
