@@ -4680,7 +4680,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react@npm:10.6.10, @storybook/react@npm:^10.2.0":
+"@storybook/react@npm:10.6.10":
   version: 10.6.10
   resolution: "@storybook/react@npm:10.6.10"
   dependencies:
@@ -4703,6 +4703,31 @@ __metadata:
     typescript:
       optional: true
   checksum: 10c0/a52737c3027750118527f31269fb5ffbd533e99be971a197ef05666a74bfab9ee2510427e6fed67f25522ce14a465c12b014b15c0896e1df1f3536ff5d934aca
+  languageName: node
+  linkType: hard
+
+"@storybook/react@npm:^11.0.0":
+  version: 11.0.2
+  resolution: "@storybook/react@npm:11.0.2"
+  peerDependencies:
+    "@types/react": ^18.0.0 || ^19.0.0
+    "@types/react-dom": ^18.0.0 || ^19.0.0
+    react: ^18.0.0 || ^19.0.0
+    react-docgen: ^8.0.2
+    react-docgen-typescript: ^2.2.2
+    react-dom: ^18.0.0 || ^19.0.0
+    storybook: ^11.0.2
+    typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    "@types/react-dom":
+      optional: true
+    react-docgen:
+      optional: true
+    react-docgen-typescript:
+      optional: true
+  checksum: 10c0/25d7a5a4724bc851823631bbb8047b425dce38edbdfa9f16d3cdc3bd23875d29515aa783331b8cccae01112baed016f04d3880f120eeb76d82141adeab9ef5b2
   languageName: node
   linkType: hard
 
@@ -10021,7 +10046,7 @@ __metadata:
     "@next/bundle-analyzer": "npm:^16.1.5"
     "@storybook/addon-themes": "npm:^10.2.0"
     "@storybook/nextjs": "npm:^10.2.0"
-    "@storybook/react": "npm:^10.2.0"
+    "@storybook/react": "npm:^11.0.0"
     "@tabler/icons-react": "npm:^3.36.1"
     "@testing-library/dom": "npm:^10.4.1"
     "@testing-library/jest-dom": "npm:^7.0.0"
