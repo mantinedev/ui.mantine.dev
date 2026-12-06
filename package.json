@@ -47,7 +47,7 @@
   "devDependencies": {
     "@babel/core": "^8.0.0",
     "@storybook/addon-themes": "^11.0.0",
-    "@storybook/nextjs": "^10.2.0",
+    "@storybook/nextjs": "^11.0.0",
     "@storybook/react": "^11.0.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^8.0.0",
