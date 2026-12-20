@@ -1,7 +1,7 @@
 .root {
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-6));
+  background-color: var(--mantine-color-surface-panel);
   box-shadow: var(--mantine-shadow-md);
-  border: 1px solid light-dark(var(--mantine-color-gray-1), var(--mantine-color-dark-4));
+  border: 1px solid var(--mantine-color-border-subtle);
 }
 
 .indicator {

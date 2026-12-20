@@ -35,7 +35,11 @@ export function CardWithStats() {
           <Text fz="xs" c="dimmed">
             80% completed
           </Text>
-          <RingProgress size={18} thickness={2} sections={[{ value: 80, color: 'blue' }]} />
+          <RingProgress
+            size={18}
+            thickness={2}
+            sections={[{ value: 80, color: 'blue', 'aria-label': 'Running challenge completion' }]}
+          />
         </Group>
       </Group>
       <Text mt="sm" mb="md" c="dimmed" fz="xs">

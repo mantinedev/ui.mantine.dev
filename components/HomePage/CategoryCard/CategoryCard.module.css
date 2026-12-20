@@ -17,8 +17,8 @@
 .card {
   cursor: pointer;
   position: relative;
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-5));
-  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-7));
+  background-color: var(--mantine-color-surface-panel);
+  border: 1px solid var(--mantine-color-border-subtle);
 
   @mixin hover {
     .image {

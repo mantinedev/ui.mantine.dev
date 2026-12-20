@@ -1,7 +1,7 @@
 .wrapper {
   position: relative;
   box-sizing: border-box;
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-8));
+  background-color: var(--mantine-color-surface-page);
 }
 
 .inner {

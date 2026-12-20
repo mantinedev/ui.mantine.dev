@@ -7,8 +7,6 @@ import classes from './CanvasHeader.module.css';
 export interface CanvasHeaderProps extends UiComponent, React.ComponentPropsWithoutRef<'div'> {
   state: string;
   onStateChange: (state: string) => void;
-  onPrimaryColorChange: (color: string) => void;
-  primaryColor: string;
   excludeExternal?: boolean;
   zIndex?: number;
 }
@@ -19,8 +17,6 @@ export function CanvasHeader({
   component,
   state,
   onStateChange,
-  primaryColor,
-  onPrimaryColorChange,
   excludeExternal = false,
   zIndex,
   ...others

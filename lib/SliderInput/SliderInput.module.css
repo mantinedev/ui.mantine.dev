@@ -29,12 +29,6 @@
   height: 16px;
 }
 
-.track {
-  &::before {
-    background-color: (var(--mantine-color-gray-4), var(--mantine-color-dark-3));
-  }
-}
-
 .bar {
   border-radius: 0;
 }

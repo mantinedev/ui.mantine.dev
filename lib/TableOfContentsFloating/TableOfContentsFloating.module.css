@@ -14,10 +14,10 @@
   height: var(--link-height);
   border-top-right-radius: var(--mantine-radius-sm);
   border-bottom-right-radius: var(--mantine-radius-sm);
-  border-left: 2px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-4));
+  border-left: 2px solid var(--mantine-color-border-subtle);
 
   @mixin hover {
-    background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+    background-color: var(--mantine-color-surface-muted);
   }
 }
 
@@ -29,7 +29,7 @@
 .indicator {
   transition: transform 150ms ease;
   border: 2px solid light-dark(var(--mantine-color-blue-7), var(--mantine-color-blue-4));
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-7));
+  background-color: var(--mantine-color-surface-panel);
   height: var(--indicator-size);
   width: var(--indicator-size);
   border-radius: var(--indicator-size);

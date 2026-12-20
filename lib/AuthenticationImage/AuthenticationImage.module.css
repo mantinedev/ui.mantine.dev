@@ -5,7 +5,7 @@
 }
 
 .form {
-  border-right: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-7));
+  border-right: 1px solid var(--mantine-color-border);
   min-height: 900px;
   max-width: 450px;
   padding: 30px;

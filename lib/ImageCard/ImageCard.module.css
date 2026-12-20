@@ -1,7 +1,7 @@
 .card {
   position: relative;
   height: 280px;
-  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+  background-color: var(--mantine-color-surface-muted);
 
   @mixin hover {
     & .image {

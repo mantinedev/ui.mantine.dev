@@ -56,8 +56,7 @@ export function AuthenticationForm(props: PaperProps) {
             <TextInput
               label="Name"
               placeholder="Your name"
-              value={form.values.name}
-              onChange={(event) => form.setFieldValue('name', event.currentTarget.value)}
+              {...form.getInputProps('name')}
               radius="md"
             />
           )}
@@ -66,9 +65,7 @@ export function AuthenticationForm(props: PaperProps) {
             required
             label="Email"
             placeholder="hello@mantine.dev"
-            value={form.values.email}
-            onChange={(event) => form.setFieldValue('email', event.currentTarget.value)}
-            error={form.errors.email && 'Invalid email'}
+            {...form.getInputProps('email')}
             radius="md"
           />
 
@@ -76,17 +73,14 @@ export function AuthenticationForm(props: PaperProps) {
             required
             label="Password"
             placeholder="Your password"
-            value={form.values.password}
-            onChange={(event) => form.setFieldValue('password', event.currentTarget.value)}
-            error={form.errors.password && 'Password should include at least 6 characters'}
+            {...form.getInputProps('password')}
             radius="md"
           />
 
           {type === 'register' && (
             <Checkbox
               label="I accept terms and conditions"
-              checked={form.values.terms}
-              onChange={(event) => form.setFieldValue('terms', event.currentTarget.checked)}
+              {...form.getInputProps('terms', { type: 'checkbox' })}
             />
           )}
         </Stack>

@@ -20,9 +20,9 @@ jobs:
         with:
           node-version-file: '.nvmrc'
           cache: 'yarn'
-          cache-dependency-path: '**/yarn.lock'
+          cache-dependency-path: 'yarn.lock'
       - name: Install dependencies
-        run: yarn
+        run: yarn install --immutable
       - name: Run build
         run: npm run build
       - name: Run tests

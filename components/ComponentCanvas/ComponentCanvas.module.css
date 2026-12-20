@@ -1,7 +1,7 @@
 .canvas {
   border-radius: var(--mantine-radius-md);
-  border: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-6));
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-6));
+  border: 1px solid var(--mantine-color-border-subtle);
+  background-color: var(--mantine-color-surface-panel);
 
   &:not(:first-of-type) {
     margin-top: calc(var(--mantine-spacing-xl) * 2);
@@ -9,7 +9,7 @@
 }
 
 .body {
-  background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+  background-color: var(--mantine-color-surface-muted);
   padding: var(--mantine-spacing-xs) var(--mantine-spacing-md);
   border-bottom-right-radius: calc(var(--mantine-radius-md) - 1px);
   border-bottom-left-radius: calc(var(--mantine-radius-md) - 1px);
@@ -31,7 +31,7 @@
 
 .bodyWithCode {
   padding: 0;
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-8));
+  background-color: var(--mantine-color-surface-page);
 }
 
 .code {
@@ -42,13 +42,13 @@
 }
 
 .preview {
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-7));
+  background-color: var(--mantine-color-surface-page);
   padding: var(--mantine-spacing-md);
   border-radius: var(--mantine-radius-md);
   position: relative;
 
   &[data-dimmed] {
-    background-color: light-dark(var(--mantine-color-gray-0), var(--mantine-color-dark-6));
+    background-color: var(--mantine-color-surface-muted);
   }
 
   @media (max-width: $mantine-breakpoint-sm) {

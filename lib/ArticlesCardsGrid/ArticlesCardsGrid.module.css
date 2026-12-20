@@ -10,7 +10,7 @@
     z-index: 1;
     transform: scale(1.01);
     box-shadow: var(--mantine-shadow-md);
-    border-color: light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-5));
+    border-color: var(--mantine-color-border-subtle);
   }
 }
 

@@ -3,8 +3,8 @@
   align-items: center;
   padding: calc(var(--mantine-spacing-xl) * 2);
   border-radius: var(--mantine-radius-md);
-  background-color: light-dark(var(--mantine-color-white), var(--mantine-color-dark-8));
-  border: 1px solid light-dark(var(--mantine-color-gray-3), var(--mantine-color-dark-8));
+  background-color: var(--mantine-color-surface-panel);
+  border: 1px solid var(--mantine-color-border);
 
   @media (max-width: $mantine-breakpoint-sm) {
     flex-direction: column-reverse;
