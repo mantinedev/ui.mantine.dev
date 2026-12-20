@@ -1,6 +1,12 @@
 import Link from 'next/link';
-import { AppShell, Container, Group, RemoveScroll } from '@mantine/core';
-import { HeaderControls, SearchMobileControl } from '@mantinex/mantine-header';
+import { AppShell, Container, Group, RemoveScroll, Tooltip } from '@mantine/core';
+import {
+  DiscordControl,
+  GithubControl,
+  SearchControl,
+  SearchMobileControl,
+  SupportControl,
+} from '@mantinex/mantine-header';
 import { MantineLogo } from '@mantinex/mantine-logo';
 import { meta } from '@mantinex/mantine-meta';
 import { searchHandlers } from '../Search';
@@ -20,16 +26,15 @@ export function Shell({ children }: ShellProps) {
             <MantineLogo variant="ui.mantine.dev" size={30} />
           </Link>
 
-          <HeaderControls
-            visibleFrom="sm"
-            onSearch={searchHandlers.open}
-            githubLink={meta.gitHubLinks.mantineUi}
-            withDirectionToggle={false}
-            withColorScheme={false}
-            discordLink={meta.discordLink}
-          >
-            <ThemeControl />
-          </HeaderControls>
+          <Tooltip.Group openDelay={600} closeDelay={100}>
+            <Group visibleFrom="sm" gap="xs">
+              <SearchControl onClick={searchHandlers.open} />
+              <DiscordControl link={meta.discordLink} />
+              <SupportControl />
+              <GithubControl link={meta.gitHubLinks.mantineUi} />
+              <ThemeControl />
+            </Group>
+          </Tooltip.Group>
 
           <Group hiddenFrom="sm">
             <SearchMobileControl onSearch={searchHandlers.open} />

@@ -3192,108 +3192,118 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mantine/carousel@portal:../mantine/packages/@mantine/carousel::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/carousel@portal:../mantine/packages/@mantine/carousel::locator=mantine-next-template%40workspace%3A."
+"@mantine/carousel@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/carousel@npm:10.0.0-alpha.1"
   peerDependencies:
-    "@mantine/core": 9.8.2
-    "@mantine/hooks": 9.8.2
+    "@mantine/core": 10.0.0-alpha.1
+    "@mantine/hooks": 10.0.0-alpha.1
     embla-carousel: ">=8.0.0"
     embla-carousel-react: ">=8.0.0"
     react: ^19.2.0
     react-dom: ^19.2.0
+  checksum: 10c0/9b3822b1caecacdbb0ba24484bb149d1017823ba5df3d99764470fe13460a8e21d58861a471f77c3547c7207ae53c02bb2005e969cf43c8c3c21b24daee3fa06
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mantine/code-highlight@portal:../mantine/packages/@mantine/code-highlight::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/code-highlight@portal:../mantine/packages/@mantine/code-highlight::locator=mantine-next-template%40workspace%3A."
+"@mantine/code-highlight@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/code-highlight@npm:10.0.0-alpha.1"
   dependencies:
     clsx: "npm:^2.1.1"
     diff: "npm:^9.0.0"
   peerDependencies:
-    "@mantine/core": 9.8.2
-    "@mantine/hooks": 9.8.2
+    "@mantine/core": 10.0.0-alpha.1
+    "@mantine/hooks": 10.0.0-alpha.1
     react: ^19.2.0
     react-dom: ^19.2.0
+  checksum: 10c0/347c12028350b497eebf76a3ed602765b33eae0c591abf4e8d8f2c4bc260c6baa3b41f678ec4b8827f74c4e5e94f16e04074b23a9211c242330413237bc6160f
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mantine/colors-generator@portal:../mantine/packages/@mantine/colors-generator::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/colors-generator@portal:../mantine/packages/@mantine/colors-generator::locator=mantine-next-template%40workspace%3A."
+"@mantine/colors-generator@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/colors-generator@npm:10.0.0-alpha.1"
   dependencies:
     culori: "npm:^4.0.2"
+  checksum: 10c0/94ca12be21b248fb118a5ba7dc4edd7098ab5609c6da49069dc618cc57d5722f68cf3c04fe384a04713e2e991eaccf3dbad0d6fc115a583f9c97036b51d2b544
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mantine/core@portal:../mantine/packages/@mantine/core::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/core@portal:../mantine/packages/@mantine/core::locator=mantine-next-template%40workspace%3A."
+"@mantine/core@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/core@npm:10.0.0-alpha.1"
   dependencies:
     "@floating-ui/react": "npm:^0.27.20"
     clsx: "npm:^2.1.1"
     react-remove-scroll: "npm:^2.7.2"
     type-fest: "npm:^5.10.0"
   peerDependencies:
-    "@mantine/hooks": 9.8.2
+    "@mantine/hooks": 10.0.0-alpha.1
     react: ^19.2.0
     react-dom: ^19.2.0
+  checksum: 10c0/32d7b4bd17e5801ddc66b36750b560eaa51843bfd11f3f7ea1428c6e21207899b6d7a6a78331d4eb39a0e4f8d56635a8813d8109f5ab403c92dd4b5f665bfabc
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mantine/dropzone@portal:../mantine/packages/@mantine/dropzone::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/dropzone@portal:../mantine/packages/@mantine/dropzone::locator=mantine-next-template%40workspace%3A."
+"@mantine/dropzone@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/dropzone@npm:10.0.0-alpha.1"
   dependencies:
     react-dropzone: "npm:20.2.1"
   peerDependencies:
-    "@mantine/core": 9.8.2
-    "@mantine/hooks": 9.8.2
+    "@mantine/core": 10.0.0-alpha.1
+    "@mantine/hooks": 10.0.0-alpha.1
     react: ^19.2.0
     react-dom: ^19.2.0
+  checksum: 10c0/ea4983ad629646433e4a06751c34b595fd11be55ef4a0713862ac5634b76c11abb41eb9cdf8af0e3329479d5634b792bf2ca7001b4124a86604115cdea3fbeb3
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mantine/form@portal:../mantine/packages/@mantine/form::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/form@portal:../mantine/packages/@mantine/form::locator=mantine-next-template%40workspace%3A."
+"@mantine/form@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/form@npm:10.0.0-alpha.1"
   dependencies:
     "@standard-schema/spec": "npm:^1.1.0"
     fast-deep-equal: "npm:^3.1.3"
   peerDependencies:
     react: ^19.2.0
+  checksum: 10c0/6110f6dc26bab1276098967ee254da6186326bb5d68ce932a95ff0ed46ea603119b4ef748c67724a6bfdc508b8c7c294e972db0a98ec700cd9c0b6a4c08c6707
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mantine/hooks@portal:../mantine/packages/@mantine/hooks::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/hooks@portal:../mantine/packages/@mantine/hooks::locator=mantine-next-template%40workspace%3A."
+"@mantine/hooks@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/hooks@npm:10.0.0-alpha.1"
   peerDependencies:
-    react: ^19.2.0
-  languageName: node
-  linkType: soft
-
-"@mantine/spotlight@portal:../mantine/packages/@mantine/spotlight::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/spotlight@portal:../mantine/packages/@mantine/spotlight::locator=mantine-next-template%40workspace%3A."
-  dependencies:
-    "@mantine/store": "npm:9.8.2"
-  peerDependencies:
-    "@mantine/core": 9.8.2
-    "@mantine/hooks": 9.8.2
     react: ^19.2.0
     react-dom: ^19.2.0
+  checksum: 10c0/6e34fa285af2392095aba54a36e0cf8737c28e2e83bca02069059e5a0c614e3704e897f9a31bb7dd948cd5e9db3e3068184f89fbfe476c7e7ff69518168ec80d
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mantine/store@portal:../mantine/packages/@mantine/store::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantine/store@portal:../mantine/packages/@mantine/store::locator=mantine-next-template%40workspace%3A."
+"@mantine/spotlight@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/spotlight@npm:10.0.0-alpha.1"
+  dependencies:
+    "@mantine/store": "npm:10.0.0-alpha.1"
+  peerDependencies:
+    "@mantine/core": 10.0.0-alpha.1
+    "@mantine/hooks": 10.0.0-alpha.1
+    react: ^19.2.0
+    react-dom: ^19.2.0
+  checksum: 10c0/e6abc3e6fd72107351cabe28f2c3ee042367d1deb6aff28b1939465a7e79ff38709cee30d31ec5c66dc2e8c1cee1755d3ca297fe3588eeba17eb4db0c6f08de5
+  languageName: node
+  linkType: hard
+
+"@mantine/store@npm:10.0.0-alpha.1":
+  version: 10.0.0-alpha.1
+  resolution: "@mantine/store@npm:10.0.0-alpha.1"
   peerDependencies:
     react: ^19.2.0
+  checksum: 10c0/bf90b61a52ebf3b4cd210ad9b749888e714468f6aa339183813c9a944fc249fdb2facbf715630564c03552c1ea61ca247f1f7650f366c306aa069ef110c5b22e
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@mantinex/dev-icons@npm:^2.0.0":
   version: 2.0.0
@@ -3307,18 +3317,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mantinex/mantine-header@portal:../mantine/packages/@mantinex/mantine-header::locator=mantine-next-template%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mantinex/mantine-header@portal:../mantine/packages/@mantinex/mantine-header::locator=mantine-next-template%40workspace%3A."
+"@mantinex/mantine-header@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "@mantinex/mantine-header@npm:2.0.0"
   peerDependencies:
     "@mantine/core": ">=7.0.0"
     "@mantine/hooks": ">=7.0.0"
     "@mantinex/dev-icons": ">=1.0.0"
-    "@phosphor-icons/react": ">=2.0.0"
-    react: ^19.2.0
-    react-dom: ^19.2.0
+    "@tabler/icons-react": ">=2.0.0"
+    react: ^18.x || ^19.x
+    react-dom: ^18.x || ^19.x
+  checksum: 10c0/8052f2be7f78461b79a9e6d71b8d8864360a456e821070aa1cee8db2c05c936f2778cc47412f034f3bbdbe52f7aef4459e24cbab33035f470056939a3468b003
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@mantinex/mantine-logo@npm:^2.0.0":
   version: 2.0.0
@@ -9421,16 +9432,16 @@ __metadata:
     "@dnd-kit/core": "npm:^6.3.1"
     "@dnd-kit/sortable": "npm:^10.0.0"
     "@dnd-kit/utilities": "npm:^3.2.2"
-    "@mantine/carousel": "portal:../mantine/packages/@mantine/carousel"
-    "@mantine/code-highlight": "portal:../mantine/packages/@mantine/code-highlight"
-    "@mantine/colors-generator": "portal:../mantine/packages/@mantine/colors-generator"
-    "@mantine/core": "portal:../mantine/packages/@mantine/core"
-    "@mantine/dropzone": "portal:../mantine/packages/@mantine/dropzone"
-    "@mantine/form": "portal:../mantine/packages/@mantine/form"
-    "@mantine/hooks": "portal:../mantine/packages/@mantine/hooks"
-    "@mantine/spotlight": "portal:../mantine/packages/@mantine/spotlight"
+    "@mantine/carousel": "npm:10.0.0-alpha.1"
+    "@mantine/code-highlight": "npm:10.0.0-alpha.1"
+    "@mantine/colors-generator": "npm:10.0.0-alpha.1"
+    "@mantine/core": "npm:10.0.0-alpha.1"
+    "@mantine/dropzone": "npm:10.0.0-alpha.1"
+    "@mantine/form": "npm:10.0.0-alpha.1"
+    "@mantine/hooks": "npm:10.0.0-alpha.1"
+    "@mantine/spotlight": "npm:10.0.0-alpha.1"
     "@mantinex/dev-icons": "npm:^2.0.0"
-    "@mantinex/mantine-header": "portal:../mantine/packages/@mantinex/mantine-header"
+    "@mantinex/mantine-header": "npm:^2.0.0"
     "@mantinex/mantine-logo": "npm:^2.0.0"
     "@mantinex/mantine-meta": "npm:^2.0.0"
     "@next/bundle-analyzer": "npm:^16.1.5"

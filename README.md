@@ -4,7 +4,7 @@
 
 ## Developing against Mantine 10
 
-Check out the `10.0` branches of `mantine` and `ui.mantine.dev` in sibling directories. In `../mantine`, run `yarn install` and `npm run build`. Then run `yarn install` and `yarn dev` here. The `@mantine/*` packages link to the sibling checkout; rebuild Mantine after changing its source.
+On the `10.0` branch, run `yarn install` to install the published Mantine packages, then `yarn dev` to start the site at [localhost:1764](http://localhost:1764).
 
 ## Contributing
 
